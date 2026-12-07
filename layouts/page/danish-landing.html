@@ -57,6 +57,46 @@
         .da-content a {
             color: var(--color-navy);
         }
+        .kd-box {
+            background: var(--color-navy);
+            border-left: var(--border-thick) solid var(--color-amber);
+            padding: 2rem 2.25rem;
+            margin: 2rem 0 0.5rem;
+            scroll-margin-top: 100px;
+        }
+        .da-content .kd-box h2 {
+            margin-top: 0;
+            color: var(--color-white);
+            text-transform: none;
+            letter-spacing: 0;
+            font-size: 1.35rem;
+            line-height: 1.35;
+        }
+        .da-content .kd-box p {
+            color: rgba(255, 255, 255, 0.85);
+        }
+        .da-content .kd-box .kd-label {
+            color: var(--color-amber);
+            font-family: var(--font-heading);
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.5rem;
+        }
+        .kd-box .cta-buttons {
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .da-content .kd-box .btn-primary {
+            color: var(--color-navy);
+        }
+        .da-content .kd-box .btn-secondary {
+            color: var(--color-white);
+        }
+        .da-content .kd-box .btn-secondary:hover {
+            color: var(--color-navy);
+        }
         .da-contact dl {
             display: grid;
             grid-template-columns: max-content 1fr;
@@ -80,6 +120,9 @@
             .da-content {
                 padding: 2rem 1.25rem;
             }
+            .kd-box {
+                padding: 1.5rem 1.25rem;
+            }
         }
     </style>
 </head>
@@ -91,6 +134,7 @@
                 <a href="/da/" class="logo">Metiri Consult</a>
             </div>
             <ul class="nav-menu">
+                <li><a href="#kommunedea">kommunedea.dk</a></li>
                 <li><a href="#ydelser">Ydelser</a></li>
                 <li><a href="#baggrund">Baggrund</a></li>
                 <li><a href="#kontakt">Kontakt</a></li>
