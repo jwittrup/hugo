@@ -8,7 +8,7 @@ url: "/da/publikationer/"
 
 Mine analyser af kommuner og offentlige institutioner er udgivet af blandt andre CEPOS, ROCKWOOL Fonden og KORA (i dag VIVE).
 
-## Kommuner og offentlig service {#kommuner}
+## Kommunernes produktivitet og service {#kommuner}
 
 <div class="da-pub">
 <h3><a href="https://cepos.dk/artikler/effektiviseringsmuligheder-i-de-kommunale-dagtilbud/">Effektiviseringsmuligheder i de kommunale dagtilbud</a></h3>
@@ -29,39 +29,9 @@ Mine analyser af kommuner og offentlige institutioner er udgivet af blandt andre
 </div>
 
 <div class="da-pub">
-<h3><a href="https://www.vive.dk/da/udgivelser/benchmarking-og-effektivitetsanalyse-af-danskuddannelse-til-voksne-udlaendinge-lxmbg1vd/">Benchmarking- og effektivitetsanalyse af danskuddannelse til voksne udlændinge: Sprogcentrenes resultater og afregningspriser i 2013-2017</a></h3>
-<p class="da-pub-meta">Med Iben Bolvig, Henrik Lindegaard Andersen, Astrid Kiil og Christophe Kolodziejczyk · VIVE · 2019</p>
-<p>Benchmarking af resultater og priser i 50 sprogcentre for Udlændinge- og Integrationsministeriet.</p>
-</div>
-
-<div class="da-pub">
-<h3><a href="https://pure.vive.dk/ws/files/2311850/Benchmarking_af_jobcentrene.pdf">Benchmarking af jobcentrene: Bidrag til Rigsrevisionens undersøgelse af jobcentrene</a></h3>
-<p class="da-pub-meta">Med Iben Bolvig og Kurt Houlberg · VIVE · 2018</p>
-<p>Benchmarking af jobcentrenes resultater og effektivitet, og en analyse af, hvad der kendetegner effektive jobcentre.</p>
-</div>
-
-<div class="da-pub">
 <h3><a href="https://www.vive.dk/da/udgivelser/aeldreplejebehovet-i-koebenhavn-rv783qzn/">Ældreplejebehovet i København: Demografi og socioøkonomi 2010-2016</a></h3>
 <p class="da-pub-meta">Med Anne Line Tenney Jordan, Søren Teglgaard Jakobsen og Peter Holdt-Olesen · VIVE · 2017</p>
 <p>Hvordan befolkningens sammensætning og socioøkonomi påvirker behovet for ældrepleje i København.</p>
-</div>
-
-<div class="da-pub">
-<h3><a href="https://www.vive.dk/da/udgivelser/nedrivninger-af-huse-og-fremtidige-nedrivningsbehov-i-danmark-dx357qzb/">Nedrivninger af huse og fremtidige nedrivningsbehov i Danmark</a></h3>
-<p class="da-pub-meta">Med Nicolai Kristensen og Christophe Kolodziejczyk · KORA · 2017</p>
-<p>Registerbaseret opgørelse af, hvor mange huse der er nedrivningsklare, og simulation af det fremtidige nedrivningsbehov.</p>
-</div>
-
-<div class="da-pub">
-<h3><a href="https://www.vive.dk/da/udgivelser/benchmarking-og-effektivitet-af-danskuddannelse-for-udlaendinge-4vl076vj/">Benchmarking og effektivitet af danskuddannelse for udlændinge</a></h3>
-<p class="da-pub-meta">Med Rasmus Højbjerg Jacobsen, Astrid Kiil og Christophe Kolodziejczyk · KORA · 2016</p>
-<p>Benchmarking af sprogcentrenes effektivitet i perioden 2008-2013.</p>
-</div>
-
-<div class="da-pub">
-<h3><a href="https://www.vive.dk/da/udgivelser/benchmarking-af-koebenhavn-yz2d2kv1/">Benchmarking af København</a></h3>
-<p class="da-pub-meta">KORA · 2015</p>
-<p>Analyse af Københavns placering på internationale ranglister for konkurrenceevne og vækst.</p>
 </div>
 
 <div class="da-pub">
@@ -76,7 +46,7 @@ Mine analyser af kommuner og offentlige institutioner er udgivet af blandt andre
 <p>Udarbejdet for Produktivitetskommissionen: et mål for kommunernes serviceniveau og potentialet for produktivitetsforbedringer.</p>
 </div>
 
-## Børn og uddannelse {#uddannelse}
+## Skoler og uddannelse {#uddannelse}
 
 <div class="da-pub">
 <h3><a href="https://www.vive.dk/da/udgivelser/karakter-og-proeveeffekter-i-de-danske-folkeskoler-2014-2016-8368/">Karakter- og prøveeffekter i de danske folkeskoler 2014-2016</a></h3>
@@ -119,7 +89,39 @@ Mine analyser af kommuner og offentlige institutioner er udgivet af blandt andre
 <p>Hvor meget skolerne løfter elevernes karakterer ved afgangsprøven, når der er taget højde for elevernes sociale baggrund.</p>
 </div>
 
-## Domstole {#domstole}
+## Beskæftigelse og integration {#beskaeftigelse}
+
+<div class="da-pub">
+<h3><a href="https://www.vive.dk/da/udgivelser/benchmarking-og-effektivitetsanalyse-af-danskuddannelse-til-voksne-udlaendinge-lxmbg1vd/">Benchmarking- og effektivitetsanalyse af danskuddannelse til voksne udlændinge: Sprogcentrenes resultater og afregningspriser i 2013-2017</a></h3>
+<p class="da-pub-meta">Med Iben Bolvig, Henrik Lindegaard Andersen, Astrid Kiil og Christophe Kolodziejczyk · VIVE · 2019</p>
+<p>Benchmarking af resultater og priser i 50 sprogcentre for Udlændinge- og Integrationsministeriet.</p>
+</div>
+
+<div class="da-pub">
+<h3><a href="https://pure.vive.dk/ws/files/2311850/Benchmarking_af_jobcentrene.pdf">Benchmarking af jobcentrene: Bidrag til Rigsrevisionens undersøgelse af jobcentrene</a></h3>
+<p class="da-pub-meta">Med Iben Bolvig og Kurt Houlberg · VIVE · 2018</p>
+<p>Benchmarking af jobcentrenes resultater og effektivitet, og en analyse af, hvad der kendetegner effektive jobcentre.</p>
+</div>
+
+<div class="da-pub">
+<h3><a href="https://www.vive.dk/da/udgivelser/benchmarking-og-effektivitet-af-danskuddannelse-for-udlaendinge-4vl076vj/">Benchmarking og effektivitet af danskuddannelse for udlændinge</a></h3>
+<p class="da-pub-meta">Med Rasmus Højbjerg Jacobsen, Astrid Kiil og Christophe Kolodziejczyk · KORA · 2016</p>
+<p>Benchmarking af sprogcentrenes effektivitet i perioden 2008-2013.</p>
+</div>
+
+## Øvrige {#oevrige}
+
+<div class="da-pub">
+<h3><a href="https://www.vive.dk/da/udgivelser/nedrivninger-af-huse-og-fremtidige-nedrivningsbehov-i-danmark-dx357qzb/">Nedrivninger af huse og fremtidige nedrivningsbehov i Danmark</a></h3>
+<p class="da-pub-meta">Med Nicolai Kristensen og Christophe Kolodziejczyk · KORA · 2017</p>
+<p>Registerbaseret opgørelse af, hvor mange huse der er nedrivningsklare, og simulation af det fremtidige nedrivningsbehov.</p>
+</div>
+
+<div class="da-pub">
+<h3><a href="https://www.vive.dk/da/udgivelser/benchmarking-af-koebenhavn-yz2d2kv1/">Benchmarking af København</a></h3>
+<p class="da-pub-meta">KORA · 2015</p>
+<p>Analyse af Københavns placering på internationale ranglister for konkurrenceevne og vækst.</p>
+</div>
 
 <div class="da-pub">
 <h3><a href="https://tidsskrift.dk/politica/article/view/69921">Kolde hænder eller køligt overblik? En analyse af konsekvenserne af "bureaukrati" ved domstolene</a></h3>
