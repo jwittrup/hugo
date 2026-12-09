@@ -6,7 +6,7 @@ layout: "danish-landing"
 url: "/da/publikationer/"
 ---
 
-Mine analyser af kommuner og offentlige institutioner er udgivet af blandt andre CEPOS, ROCKWOOL Fonden og KORA (i dag VIVE).
+Mine analyser af kommuner og offentlige institutioner er udgivet af blandt andre CEPOS, ROCKWOOL Fonden og KORA (i dag VIVE). Mine publikationer på engelsk findes på [den engelske publikationsside](/publications/).
 
 ## Kommunernes produktivitet og service {#kommuner}
 
@@ -128,7 +128,3 @@ Mine analyser af kommuner og offentlige institutioner er udgivet af blandt andre
 <p class="da-pub-meta">Politica, årg. 41, nr. 2 · 2009</p>
 <p>Effekterne af byretternes ressourceforbrug på ledelse og administration.</p>
 </div>
-
-## Publikationer på engelsk {#engelsk}
-
-Mine publikationer på engelsk findes på [den engelske publikationsside](/publications/). Det gælder blandt andet tre af studierne om kommunernes effektivitet for ROCKWOOL Fonden (Study Papers 230–232), benchmarking af folkeskoler og erhvervsuddannelser samt mit internationale arbejde med domstole, sagsvægte og retssystemer i bl.a. Georgien, Moldova og Ukraine.
