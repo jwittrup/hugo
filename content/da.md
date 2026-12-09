@@ -35,6 +35,6 @@ Som PhD i offentlig forvaltning og tidligere embedsmand kombinerer jeg dyb fagli
 
 Mine analyser bygger på avancerede statistiske metoder og R-programmering, men resultaterne præsenteres altid i et klart og handlingsorienteret format.
 
-Mit internationale arbejde med domstole og retssystemer er beskrevet på [min engelsksprogede side](/).
+Mine rapporter og artikler om kommuner, dagtilbud og uddannelse finder du under [Publikationer](/da/publikationer/). Mit internationale arbejde med domstole og retssystemer er beskrevet på [min engelsksprogede side](/).
 
 **Lad data guide vejen til bedre resultater.**

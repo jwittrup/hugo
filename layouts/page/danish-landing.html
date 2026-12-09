@@ -7,7 +7,8 @@
     <meta name="description" content="{{ .Description }}">
     <meta name="author" content="{{ .Site.Params.author }}">
 
-    {{ partial "hreflang.html" . }}
+    {{/* hreflang only on /da/: subpages have no English counterpart */}}
+    {{ if eq .RelPermalink "/da/" }}{{ partial "hreflang.html" . }}{{ end }}
 
     <!-- External Stylesheet -->
     <link rel="stylesheet" href="/css/style.css">
@@ -97,6 +98,35 @@
         .da-content .kd-box .btn-secondary:hover {
             color: var(--color-navy);
         }
+        .da-pub {
+            margin: 1.25rem 0 1.75rem;
+            padding-left: 1.25rem;
+            border-left: 3px solid var(--color-cream-dark);
+        }
+        .da-content .da-pub h3 {
+            margin-top: 0;
+            line-height: 1.4;
+        }
+        .da-content .da-pub h3 a {
+            color: var(--color-amber-dark);
+            text-decoration: none;
+        }
+        .da-content .da-pub h3 a:hover {
+            text-decoration: underline;
+        }
+        .da-content .da-pub .da-pub-meta {
+            font-size: 0.9rem;
+            font-style: italic;
+            margin-bottom: 0.35rem;
+        }
+        .da-content .da-pub ul {
+            margin: 0.25rem 0 0.75rem 1.25rem;
+            color: var(--color-gray);
+            line-height: 1.6;
+        }
+        .da-content .da-pub li {
+            margin-bottom: 0.4rem;
+        }
         .da-contact dl {
             display: grid;
             grid-template-columns: max-content 1fr;
@@ -134,9 +164,11 @@
                 <a href="/da/" class="logo">Metiri Consult</a>
             </div>
             <ul class="nav-menu">
-                <li><a href="#kommunedea">kommunedea.dk</a></li>
-                <li><a href="#ydelser">Ydelser</a></li>
-                <li><a href="#baggrund">Baggrund</a></li>
+                {{- $home := cond (eq .RelPermalink "/da/") "" "/da/" }}
+                <li><a href="{{ $home }}#kommunedea">kommunedea.dk</a></li>
+                <li><a href="{{ $home }}#ydelser">Ydelser</a></li>
+                <li><a href="{{ $home }}#baggrund">Baggrund</a></li>
+                <li><a href="/da/publikationer/">Publikationer</a></li>
                 <li><a href="#kontakt">Kontakt</a></li>
                 <li><a href="/" hreflang="en" lang="en">🇬🇧 English</a></li>
             </ul>
